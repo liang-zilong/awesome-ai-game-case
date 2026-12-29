@@ -8594,5 +8594,51 @@
     },
     "added_at": "2026-10-19",
     "verified_at": "2026-10-19"
+  },
+  {
+    "id": "lantern-dynasty",
+    "title": {
+      "en": "Lantern Dynasty",
+      "zh-CN": "Lantern Dynasty"
+    },
+    "summary": {
+      "en": "Meet at the drum in Lowmarket, form a party and hunt monsters together.",
+      "zh-CN": "在 Lowmarket 的大鼓旁会合，组队猎杀怪物。"
+    },
+    "description": {
+      "en": "A free online role-playing game by BytesGlue for desktop browsers and Windows. Choose one of seven combat schools. Players must be at least 16 and create a free account. Optional in-game purchases include randomized items.",
+      "zh-CN": "BytesGlue 开发的免费在线角色扮演游戏，可在桌面浏览器或 Windows 上游玩。玩家可以从七个战斗流派中选择一个，须年满 16 岁并注册免费账号。游戏提供可选内购，包括随机物品。"
+    },
+    "creator": "BytesGlue",
+    "platforms": [
+      "web",
+      "pc"
+    ],
+    "ai_roles": [
+      "art_audio"
+    ],
+    "models": [],
+    "status": "playable",
+    "play_url": "https://lanterndynasty.com/play/?utm_source=aigamecase&utm_medium=directory&utm_campaign=browser_launch",
+    "source_url": "https://itch.io/t/7989380/lantern-dynasty-is-out-on-itchio-seven-schools-and-a-first-hunt-in-lowmarket",
+    "x_post_url": null,
+    "cover_url": "/cases/lantern-dynasty.jpg",
+    "preview_mode": "none",
+    "added_at": "2026-12-29",
+    "verified_at": "2026-12-29",
+    "genre": "role_playing",
+    "cover_source_url": "https://lanterndynasty.com/kit/lantern-dynasty-fight-cursed-circle.jpg",
+    "cover_alt": {
+      "en": "Violet hands rise in a circle around a fighter on the grass.",
+      "zh-CN": "草地上，紫色手掌在战士周围围成一圈，从地面升起。"
+    },
+    "gameplay": {
+      "en": "Choose a school, target enemies and collect equipment. Friends can meet on the same server and press T to form a party.",
+      "zh-CN": "选择流派、瞄准敌人并收集装备。好友可在同一服务器会合，按 T 键组队。"
+    },
+    "ai_use": {
+      "en": "In its release announcement, the studio discloses AI use for some artwork and voices. The announcement does not name individual models.",
+      "zh-CN": "工作室在发行公告中说明，部分美术和配音使用了人工智能。公告未列出具体模型。"
+    }
   }
 ]
